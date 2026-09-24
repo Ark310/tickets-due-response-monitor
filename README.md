@@ -93,7 +93,7 @@ History note: this folder was never under git. The dated commits were rebuilt fr
 
 ## 🤖 Built with AI
 
-- **Original script (Jan 2026):** written with an AI chat assistant (the docstring is a change list: "MODIFIED FOR: … NO Teams webhook"). No session logs survive, so there are no session counts.
+- **Original script (Jan 2026):** written with ChatGPT (the docstring is a change list: "MODIFIED FOR: … NO Teams webhook"). ChatGPT conversation logs were not kept, so there are no session counts.
 - **Claude Code (May–June 2026 portfolio pass):** threshold refactor and placeholder config for the first public version.
 - **Claude Code (September 2026):** rebuilt the dated history, sanitized it (scan: clean), took the usage figures from the run log, and wrote this README.
 - **Commits:** 4, each with a `Co-Authored-By: Claude` trailer. **Tests:** none (needs a live portal). `python -m py_compile` passes.
