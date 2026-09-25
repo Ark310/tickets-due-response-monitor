@@ -9,11 +9,29 @@ A small Playwright script that checks a support portal's "tickets due a response
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?logo=anthropic&logoColor=white)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 Tickets waiting on a reply from the support team piled up on busy days, and nobody noticed until the queue was large. The portal already had a saved query for "tickets due response", but someone had to remember to open it.
 
 This script opens that query on a schedule, exports it, counts the rows and prints a message sized to the problem: nothing when the queue is short, a quick heads-up when it is getting busy, and a clear call to action when it is too long. A Power Automate Desktop flow runs it at 9 a.m., captures stdout and posts the message to the team chat. Every run is also appended to a local log, so the queue size can be tracked over time.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+Tickets waiting on a reply piled up on busy days, and nobody noticed until the queue was large.
+
+## 📈 Impact
+
+- The team gets a message sized to the problem every weekday morning: nothing when the queue is short, and a clear call to action when it is too long.
+- 79 logged runs turned an alert into a time series of queue health (6 to 63 tickets, mean about 35).
+- Output-only design (no webhook in the code) made it safe to share and easy to reuse.
+
+`79 logged runs` · `daily 9 a.m. check`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -101,6 +119,14 @@ History note: this folder was never under git. The dated commits were rebuilt fr
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Report Downloader](https://github.com/Ark310/report-downloader) · [Incident Report Scraper](https://github.com/Ark310/incident-report-scraper) · [Portal Account De-Activator](https://github.com/Ark310/portal-account-deactivator)
+<!-- showcase:footer:end -->
 
 ## Author
 
